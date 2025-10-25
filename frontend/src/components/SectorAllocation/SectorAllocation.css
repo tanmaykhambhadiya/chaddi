@@ -1,0 +1,52 @@
+.sector-allocation-container {
+  /* ✨ CHANGE: Using a subtle gradient instead of a flat color */
+  background: linear-gradient(145deg, #27272a, #18181B);
+  
+  padding: 2.5rem;
+  border-radius: 1.25rem;
+  border: 1px solid #3F3F46;
+  width: 100%;
+  
+  /* ❌ REMOVED: The following lines were removed to allow full width */
+  /* max-width: 800px; */
+  /* margin: 0 auto; */
+
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  /* We'll use box-sizing to ensure padding is included in the width calculation */
+  box-sizing: border-box; 
+}
+
+.sector-allocation-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.4), 0 15px 15px -10px rgba(0, 0, 0, 0.3);
+}
+
+.chart-wrapper {
+  /* For full-width, a taller chart often looks better */
+  height: 550px; 
+  width: 100%;
+}
+.update-chart-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #F4F4F5;
+  background-color: #22C55E;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.update-chart-btn:hover {
+  background-color: #16A34A;
+}
+
+.loading-message {
+  color: #A1A1AA;
+  font-size: 18px;
+  text-align: center;
+  padding: 50px;
+}
